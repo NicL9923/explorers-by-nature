@@ -11,9 +11,6 @@ Read README.md and docs/game-design.md before changing scope. Use docs/first-mil
 - Multiplayer uses the shared C# authority in `Assets/Shared`, embedded for solo and hosted by `Server` for dedicated play. Preserve the explicit `hasState` protocol flag; Unity inline JSON nulls are not reliable snapshot-presence signals. Run server tests and Unity ranch tests when changing authority or serialization.
 - Commit .meta files alongside assets and pin editor/package versions. Keep generated editor data and builds out of Git.
 - Record asset provenance and redistribution rights before adding third-party content to this public repository.
-- Keep validation evidence tied to the exact code state. Never present unrun builds or performance targets as passed checks.
-- Run checks appropriate to each change. Documentation-only changes need link and diff checks, not fabricated gameplay tests.
-- Keep project documents current as working proposals become decisions.
 - Use `.agents/tools/unity.sh` for setup, opening, tests, and builds. Scene generation also runs on the first interactive editor open. The source-only compiler check does not replace Unity validation.
 - Use Blender CLI for scripted assets. `.agents/tools/make-rocks.py` regenerates the checked-in FBX stones and editable ArtSource/RiverStones.blend.
 
