@@ -48,7 +48,7 @@
 - `check-frontier-art.py`: round-trip all nine frontier FBX assets and record file hashes, dimensions, triangle counts, UV coverage and required pivot checks.
 - `make-horse-art.py`: build and render the original articulated saddle horse and packed Blender source.
 - `frontier-capture.py`: exercise gathering, riding and hunting in the player, and record the full reload with matching gameplay proof.
-- `bounded-run.sh COMMAND...`: serialize heavy validation and cap it at 3 CPU equivalents, 8 GiB memory pressure / 10 GiB hard limit, no swap, and 25 minutes; use for editor, builds, captures and rendering on the shared desktop.
+- `bounded-run.sh COMMAND...`: serialize heavy validation with RAM-scaled defaults (3 CPU equivalents, 8 GiB memory pressure / 10 GiB hard limit below 64 GiB RAM; 8 CPU equivalents, 16 GiB pressure / 20 GiB hard limit on 64+ GiB hosts like NicolasDESKTOP), no swap, and 25 minutes; use for editor, builds, captures and rendering on the shared desktop.
 - `record-frontier-validation.py --source-manifest PATH [--require-small-ui]`: verify frozen sources, matching desktop builds, tests, wardrobe/gameplay captures, encoded reloads, and multiplayer appearance/save evidence before collecting the frontier gallery and ledger artifacts.
 
 - `western-hair-capture.py`: record isolated High horse mane/tail and explorer hair close-ups with measured guide motion, four posters and a verified ten-second video.
